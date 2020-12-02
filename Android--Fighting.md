@@ -5,7 +5,7 @@
 [百度脑图](https://naotu.baidu.com/file/ef0ba1de6bb36752c349591bfcae265b)
 
 ## 一、Java ==（x周）== (12.01-12.30)
-### 1.[基础知识](http://note.youdao.com/noteshare?id=d4bdfd9df6604c090f8844aaecc9a38e&sub=EEAFB96EFDB8475FB92DECD4092F4750)
+### 1.[基础知识](https://github.com/dl7941786/GoInterview/wiki/java-基础知识)
 ### 2.多线程
 ### 3.JVM
 ### 4.Android源码与设计模式
